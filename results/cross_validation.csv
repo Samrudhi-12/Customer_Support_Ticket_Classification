@@ -1,0 +1,4 @@
+model,cv_macro_f1,cv_f1_std,cv_accuracy
+Logistic Regression,0.876448,0.044754,0.877778
+Multinomial Naive Bayes,0.871564,0.050455,0.872222
+Majority baseline,0.066667,0.000000,0.200000

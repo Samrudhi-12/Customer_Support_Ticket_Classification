@@ -1,0 +1,14 @@
+{
+  "records": 225,
+  "families": 75,
+  "train_records": 180,
+  "test_records": 45,
+  "model": "Logistic Regression",
+  "cv_macro_f1": 0.8764482284141726,
+  "test_accuracy": 0.9555555555555556,
+  "test_macro_f1": 0.9554179566563468,
+  "accepted_coverage": 0.6666666666666666,
+  "accepted_accuracy": 1.0,
+  "stress_accuracy": 0.9,
+  "threshold_for_demo": 0.55
+}

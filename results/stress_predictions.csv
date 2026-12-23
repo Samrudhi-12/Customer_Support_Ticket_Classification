@@ -1,0 +1,11 @@
+message,expected_category,prediction,correct,queue
+I made a QR payment for ₹320 and the web store says payment incomplete.,Payments,Payments,True,Billing and payments
+Request a GST receipt with the billed amount for my workplace.,Payments,Payments,True,Billing and payments
+Delivery van reached the wrong society so please guide the driver to the right building.,Delivery,Delivery,True,Logistics
+The dispatch scan never changed after leaving Kolkata.,Delivery,Technical_Issues,False,Manual review
+Please arrange money back for a jacket with a torn sleeve.,Refunds_Returns,Refunds_Returns,True,Returns desk
+The exchange parcel was picked up and I need the refund reference.,Refunds_Returns,Refunds_Returns,True,Returns desk
+The interface freezes when switching the language to Marathi.,Technical_Issues,Technical_Issues,True,Technical support
+Clicking the wishlist icon causes the client to crash.,Technical_Issues,Technical_Issues,True,Manual review
+I need to replace my account email and sign out old sessions.,Account_Support,Account_Support,True,Account support
+Forgot my sign-in credentials and the recovery page is expired.,Account_Support,Account_Support,True,Manual review

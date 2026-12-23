@@ -1,0 +1,3 @@
+# Dataset
+225 entirely fictional English customer-support tickets across five categories and 75 distinct issue families. Each family contains three paraphrases. The original examples are in scenarios.txt and were authored for this educational demonstration. They include common Indian-context terms such as UPI, GST, rupees, PIN codes and city names. No actual customer records were collected. Ticket IDs are synthetic, and scenario IDs are used only to prevent related examples crossing train and test partitions. The model sees only the message.
+The stress_examples.csv file contains ten separately authored evaluation examples. No claims are made about real-world accuracy or customer outcomes.

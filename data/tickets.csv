@@ -1,0 +1,226 @@
+ticket_id,category,scenario_id,message
+TKT-0001,Payments,Payments:upi-debit,My UPI payment of ₹749 was deducted but the order still says unpaid.
+TKT-0002,Payments,Payments:upi-debit,"Paid through BHIM and got a debit alert, yet checkout did not confirm."
+TKT-0003,Payments,Payments:upi-debit,Money left my bank via UPI; payment status is pending.
+TKT-0004,Payments,Payments:card-rejected,My debit card is being declined at checkout even though funds are available.
+TKT-0005,Payments,Payments:card-rejected,The card payment fails every time I enter OTP.
+TKT-0006,Payments,Payments:card-rejected,Unable to pay using Visa; the transaction is rejected.
+TKT-0007,Payments,Payments:double-charge,"I was charged twice for one ₹1,250 order."
+TKT-0008,Payments,Payments:double-charge,Two debit entries appeared for the same purchase in my bank statement.
+TKT-0009,Payments,Payments:double-charge,Please check a duplicate payment on a single booking.
+TKT-0010,Payments,Payments:cod-charge,I selected cash on delivery but checkout added an online payment fee.
+TKT-0011,Payments,Payments:cod-charge,Why is an extra ₹50 COD charge showing before I place the order?
+TKT-0012,Payments,Payments:cod-charge,The payable amount is higher when I choose cash instead of UPI.
+TKT-0013,Payments,Payments:wallet,The wallet balance was deducted although the transaction failed.
+TKT-0014,Payments,Payments:wallet,My stored wallet money vanished during payment.
+TKT-0015,Payments,Payments:wallet,I tried paying with wallet credits and the amount shows missing.
+TKT-0016,Payments,Payments:coupon-total,The discount code applied but my bill still shows the original total.
+TKT-0017,Payments,Payments:coupon-total,"Checkout says the coupon is valid, yet the payable price is unchanged."
+TKT-0018,Payments,Payments:coupon-total,My ₹200 voucher did not reduce the amount at payment.
+TKT-0019,Payments,Payments:emi,EMI option is missing on my credit card for this purchase.
+TKT-0020,Payments,Payments:emi,"Can I split this ₹18,000 payment into monthly instalments?"
+TKT-0021,Payments,Payments:emi,The instalment plan was displayed but cannot be selected at checkout.
+TKT-0022,Payments,Payments:invoice,Please share the GST invoice for my completed payment.
+TKT-0023,Payments,Payments:invoice,I need a tax bill with the amount and GSTIN for office reimbursement.
+TKT-0024,Payments,Payments:invoice,Where can I get the receipt for the money paid online?
+TKT-0025,Payments,Payments:bank-pending,Net banking shows success but the merchant confirmation is pending.
+TKT-0026,Payments,Payments:bank-pending,My bank transfer has not been reconciled with the order.
+TKT-0027,Payments,Payments:bank-pending,The transaction is stuck in processing after I paid through net banking.
+TKT-0028,Payments,Payments:incorrect-total,The final checkout amount includes a fee that wasn't listed on the cart.
+TKT-0029,Payments,Payments:incorrect-total,"Why did ₹899 become ₹1,049 at the payment screen?"
+TKT-0030,Payments,Payments:incorrect-total,Please explain the additional charge before I authorise this transaction.
+TKT-0031,Payments,Payments:payment-link,The payment link expired before I could complete the booking.
+TKT-0032,Payments,Payments:payment-link,Can you resend a working link to pay for my order?
+TKT-0033,Payments,Payments:payment-link,I opened the checkout URL and it says the payment session has ended.
+TKT-0034,Payments,Payments:international,My international credit card is not accepted by the payment gateway.
+TKT-0035,Payments,Payments:international,I cannot complete the transaction with a card issued abroad.
+TKT-0036,Payments,Payments:international,Does checkout support overseas cards?
+TKT-0037,Payments,Payments:otp-payment,The bank OTP for my card transaction never arrived.
+TKT-0038,Payments,Payments:otp-payment,I cannot verify the ₹600 payment because the bank code is missing.
+TKT-0039,Payments,Payments:otp-payment,The payment verification screen waits for a one-time code indefinitely.
+TKT-0040,Payments,Payments:upi-limit,"The app says UPI transaction limit exceeded for ₹12,000."
+TKT-0041,Payments,Payments:upi-limit,My payment was blocked because of the daily transfer cap.
+TKT-0042,Payments,Payments:upi-limit,I need another payment method after reaching the bank limit.
+TKT-0043,Payments,Payments:cash-change,The courier collected ₹100 more than the cash-on-delivery amount.
+TKT-0044,Payments,Payments:cash-change,I paid cash but the rider had no change; the receipt shows a smaller amount.
+TKT-0045,Payments,Payments:cash-change,The exact COD bill was ₹650 and I was asked to hand over ₹700.
+TKT-0046,Delivery,Delivery:late-parcel,My parcel was promised yesterday but hasn't reached Pune.
+TKT-0047,Delivery,Delivery:late-parcel,The expected delivery date has passed and I am still waiting.
+TKT-0048,Delivery,Delivery:late-parcel,My order is two days overdue; when will the courier arrive?
+TKT-0049,Delivery,Delivery:wrong-address,The delivery address is showing my old flat in Mumbai; can it be changed?
+TKT-0050,Delivery,Delivery:wrong-address,Please redirect this parcel to my new address in Nashik.
+TKT-0051,Delivery,Delivery:wrong-address,The shipping location is incorrect and the package is on the way.
+TKT-0052,Delivery,Delivery:tracking-stalled,Tracking has not updated since the parcel left the warehouse.
+TKT-0053,Delivery,Delivery:tracking-stalled,The consignment status has been stuck at the sorting hub for three days.
+TKT-0054,Delivery,Delivery:tracking-stalled,Where is my shipment? The tracking page shows the same scan.
+TKT-0055,Delivery,Delivery:marked-delivered,The package says delivered but nobody at my home received it.
+TKT-0056,Delivery,Delivery:marked-delivered,"Courier marked my order as handed over, yet the parcel is missing."
+TKT-0057,Delivery,Delivery:marked-delivered,"The tracking status is complete, but I did not get the item."
+TKT-0058,Delivery,Delivery:missed-attempt,The courier attempted delivery when I was at work; please reschedule.
+TKT-0059,Delivery,Delivery:missed-attempt,I missed the driver's call and need another delivery attempt tomorrow.
+TKT-0060,Delivery,Delivery:missed-attempt,Can the rider visit again after 6 pm?
+TKT-0061,Delivery,Delivery:pickup,Can I collect my parcel from the courier branch instead of home delivery?
+TKT-0062,Delivery,Delivery:pickup,Please arrange pickup at the local distribution centre.
+TKT-0063,Delivery,Delivery:pickup,I want to pick up the shipment myself from the delivery depot.
+TKT-0064,Delivery,Delivery:partial-shipment,Only one of the two packages arrived at my address.
+TKT-0065,Delivery,Delivery:partial-shipment,The shipment contained half of the ordered items; is another parcel coming?
+TKT-0066,Delivery,Delivery:partial-shipment,One box is still in transit while the other was delivered.
+TKT-0067,Delivery,Delivery:early-delivery,I need this package before Friday for a function in Aurangabad.
+TKT-0068,Delivery,Delivery:early-delivery,Is express delivery possible so the parcel arrives before I travel?
+TKT-0069,Delivery,Delivery:early-delivery,Please check whether my shipment can arrive earlier than estimated.
+TKT-0070,Delivery,Delivery:serviceability,The app says my PIN code cannot be served for shipping.
+TKT-0071,Delivery,Delivery:serviceability,Do you deliver to this area near Ahmednagar?
+TKT-0072,Delivery,Delivery:serviceability,Why is home delivery unavailable in my postal code?
+TKT-0073,Delivery,Delivery:courier-contact,How can I contact the delivery rider about my parcel?
+TKT-0074,Delivery,Delivery:courier-contact,Please tell me how to get in touch with the courier for the current shipment.
+TKT-0075,Delivery,Delivery:courier-contact,The driver cannot find our building; I need to provide directions.
+TKT-0076,Delivery,Delivery:cancel-transit,The item is already dispatched; can you stop the shipment?
+TKT-0077,Delivery,Delivery:cancel-transit,I no longer need this package and want to cancel before delivery.
+TKT-0078,Delivery,Delivery:cancel-transit,Can the courier return an in-transit parcel to the warehouse?
+TKT-0079,Delivery,Delivery:weather-delay,Heavy rain has delayed the courier in Bengaluru. When will it arrive?
+TKT-0080,Delivery,Delivery:weather-delay,The shipment is held due to road closures; please update the ETA.
+TKT-0081,Delivery,Delivery:weather-delay,Is my package delayed because of transport disruption?
+TKT-0082,Delivery,Delivery:safe-place,Can the delivery partner leave the parcel with the reception desk?
+TKT-0083,Delivery,Delivery:safe-place,Please hand over my shipment to the building security guard.
+TKT-0084,Delivery,Delivery:safe-place,"I will be out, so I want to specify a safe delivery location."
+TKT-0085,Delivery,Delivery:delivery-slot,Can I select a morning slot for grocery delivery?
+TKT-0086,Delivery,Delivery:delivery-slot,The scheduled delivery time overlaps my meeting. Please change the window.
+TKT-0087,Delivery,Delivery:delivery-slot,I want the parcel to arrive between 4 and 6 pm.
+TKT-0088,Delivery,Delivery:shipping-cost,What is the express courier charge for shipping to Jaipur?
+TKT-0089,Delivery,Delivery:shipping-cost,Please explain the delivery fee for my PIN code.
+TKT-0090,Delivery,Delivery:shipping-cost,How much does standard shipping cost for this parcel?
+TKT-0091,Refunds_Returns,Refunds_Returns:refund-delay,I returned my shoes last week but the refund of ₹999 is still pending.
+TKT-0092,Refunds_Returns,Refunds_Returns:refund-delay,The pickup is complete and I haven't received my money back.
+TKT-0093,Refunds_Returns,Refunds_Returns:refund-delay,When will the returned order amount reach my bank?
+TKT-0094,Refunds_Returns,Refunds_Returns:damaged-return,The mixer arrived damaged; I want to return it and get a refund.
+TKT-0095,Refunds_Returns,Refunds_Returns:damaged-return,The item is broken and I need a replacement or money back.
+TKT-0096,Refunds_Returns,Refunds_Returns:damaged-return,Please start a return for a cracked product.
+TKT-0097,Refunds_Returns,Refunds_Returns:wrong-product,I received a different colour than ordered and want an exchange.
+TKT-0098,Refunds_Returns,Refunds_Returns:wrong-product,The wrong item came in the box. Please issue a return pickup.
+TKT-0099,Refunds_Returns,Refunds_Returns:wrong-product,My order has the incorrect size; can I swap it?
+TKT-0100,Refunds_Returns,Refunds_Returns:return-window,Is my purchase still eligible for return after ten days?
+TKT-0101,Refunds_Returns,Refunds_Returns:return-window,How many days do I have to send this product back?
+TKT-0102,Refunds_Returns,Refunds_Returns:return-window,The exchange period seems over; what is the return policy?
+TKT-0103,Refunds_Returns,Refunds_Returns:refund-method,The refund went into store credits instead of my original bank account.
+TKT-0104,Refunds_Returns,Refunds_Returns:refund-method,Can my returned amount be refunded to UPI rather than the wallet?
+TKT-0105,Refunds_Returns,Refunds_Returns:refund-method,I want the reimbursement on the same card I used.
+TKT-0106,Refunds_Returns,Refunds_Returns:return-pickup,The return pickup was scheduled but nobody collected the item.
+TKT-0107,Refunds_Returns,Refunds_Returns:return-pickup,Please arrange another reverse pickup for my rejected product.
+TKT-0108,Refunds_Returns,Refunds_Returns:return-pickup,My return courier has not come to take the package.
+TKT-0109,Refunds_Returns,Refunds_Returns:partial-refund,I got only ₹400 back although my approved refund was ₹650.
+TKT-0110,Refunds_Returns,Refunds_Returns:partial-refund,The reimbursement is less than the amount shown on the return receipt.
+TKT-0111,Refunds_Returns,Refunds_Returns:partial-refund,Please explain why the returned amount is incomplete.
+TKT-0112,Refunds_Returns,Refunds_Returns:cancel-refund,I cancelled the booking before dispatch; when will the amount be refunded?
+TKT-0113,Refunds_Returns,Refunds_Returns:cancel-refund,My prepaid order was cancelled but I have not received the refund.
+TKT-0114,Refunds_Returns,Refunds_Returns:cancel-refund,The cancellation is confirmed; please credit the money back.
+TKT-0115,Refunds_Returns,Refunds_Returns:replacement-status,My replacement request was approved but there is no update.
+TKT-0116,Refunds_Returns,Refunds_Returns:replacement-status,I returned the defective item and am waiting for the exchange product.
+TKT-0117,Refunds_Returns,Refunds_Returns:replacement-status,Can you check the status of my replacement after return?
+TKT-0118,Refunds_Returns,Refunds_Returns:return-label,I need the return label to send this item back.
+TKT-0119,Refunds_Returns,Refunds_Returns:return-label,The reverse shipment label isn't available on my returns page.
+TKT-0120,Refunds_Returns,Refunds_Returns:return-label,Where do I print the label for a product return?
+TKT-0121,Refunds_Returns,Refunds_Returns:rejected-return,My return was rejected although the product was unused.
+TKT-0122,Refunds_Returns,Refunds_Returns:rejected-return,Why was the exchange request denied when I followed the policy?
+TKT-0123,Refunds_Returns,Refunds_Returns:rejected-return,Please review the rejected return eligibility.
+TKT-0124,Refunds_Returns,Refunds_Returns:refund-reference,Can you share the bank reference number for my processed refund?
+TKT-0125,Refunds_Returns,Refunds_Returns:refund-reference,The support page says refunded; I need the ARN to trace the credit.
+TKT-0126,Refunds_Returns,Refunds_Returns:refund-reference,Please send the reimbursement reference so I can ask my bank.
+TKT-0127,Refunds_Returns,Refunds_Returns:missing-accessory,The product came without its charger; I want an exchange.
+TKT-0128,Refunds_Returns,Refunds_Returns:missing-accessory,The box was missing an accessory so I am requesting a return.
+TKT-0129,Refunds_Returns,Refunds_Returns:missing-accessory,The delivered kit is incomplete; please arrange a replacement.
+TKT-0130,Refunds_Returns,Refunds_Returns:size-exchange,My kurta is too small and I need the next size.
+TKT-0131,Refunds_Returns,Refunds_Returns:size-exchange,Please exchange these shoes for a larger pair.
+TKT-0132,Refunds_Returns,Refunds_Returns:size-exchange,I want to swap this garment because it does not fit.
+TKT-0133,Refunds_Returns,Refunds_Returns:return-cancel,I changed my mind and want to cancel the return request.
+TKT-0134,Refunds_Returns,Refunds_Returns:return-cancel,Please stop the scheduled reverse pickup because I am keeping the item.
+TKT-0135,Refunds_Returns,Refunds_Returns:return-cancel,Can I withdraw the exchange before the courier collects it?
+TKT-0136,Technical_Issues,Technical_Issues:app-crash,The mobile app closes whenever I open my orders.
+TKT-0137,Technical_Issues,Technical_Issues:app-crash,"After the update, the application keeps crashing on launch."
+TKT-0138,Technical_Issues,Technical_Issues:app-crash,The screen suddenly disappears when I browse products.
+TKT-0139,Technical_Issues,Technical_Issues:blank-screen,The website displays a white screen after I click the catalogue.
+TKT-0140,Technical_Issues,Technical_Issues:blank-screen,Product pages stay blank while the rest of the internet works.
+TKT-0141,Technical_Issues,Technical_Issues:blank-screen,The portal loads an empty page instead of showing results.
+TKT-0142,Technical_Issues,Technical_Issues:slow-page,The search page takes more than a minute to load.
+TKT-0143,Technical_Issues,Technical_Issues:slow-page,Your app is very slow even on fast Wi-Fi.
+TKT-0144,Technical_Issues,Technical_Issues:slow-page,Every page hangs while I browse the catalogue.
+TKT-0145,Technical_Issues,Technical_Issues:button-bug,The add-to-cart button does nothing when I tap it.
+TKT-0146,Technical_Issues,Technical_Issues:button-bug,I press save but the form won't respond.
+TKT-0147,Technical_Issues,Technical_Issues:button-bug,The submit button is disabled despite completing all fields.
+TKT-0148,Technical_Issues,Technical_Issues:server-error,The website shows error 500 whenever I open the dashboard.
+TKT-0149,Technical_Issues,Technical_Issues:server-error,I keep getting a server error while browsing.
+TKT-0150,Technical_Issues,Technical_Issues:server-error,The portal says something went wrong and cannot load.
+TKT-0151,Technical_Issues,Technical_Issues:image-display,Product photographs won't load in the application.
+TKT-0152,Technical_Issues,Technical_Issues:image-display,The image placeholders stay grey on every listing.
+TKT-0153,Technical_Issues,Technical_Issues:image-display,Pictures are broken in the catalogue view.
+TKT-0154,Technical_Issues,Technical_Issues:notification-bug,Push notifications are not appearing even with permissions enabled.
+TKT-0155,Technical_Issues,Technical_Issues:notification-bug,The app no longer shows alerts on my phone.
+TKT-0156,Technical_Issues,Technical_Issues:notification-bug,Notifications stopped working after the recent update.
+TKT-0157,Technical_Issues,Technical_Issues:search-malfunction,Search returns unrelated products despite typing the exact name.
+TKT-0158,Technical_Issues,Technical_Issues:search-malfunction,The website search bar never displays any results.
+TKT-0159,Technical_Issues,Technical_Issues:search-malfunction,The filter feature isn't working with the selected category.
+TKT-0160,Technical_Issues,Technical_Issues:device-compatibility,The page layout breaks on my tablet in landscape mode.
+TKT-0161,Technical_Issues,Technical_Issues:device-compatibility,The application isn't displaying correctly on my Android device.
+TKT-0162,Technical_Issues,Technical_Issues:device-compatibility,Buttons overlap on my small phone screen.
+TKT-0163,Technical_Issues,Technical_Issues:file-upload,The attachment upload gets stuck halfway through.
+TKT-0164,Technical_Issues,Technical_Issues:file-upload,I cannot attach a photo; the progress bar freezes.
+TKT-0165,Technical_Issues,Technical_Issues:file-upload,The website rejects every file even when it's under the size limit.
+TKT-0166,Technical_Issues,Technical_Issues:download-error,The app throws an error when downloading my order receipt.
+TKT-0167,Technical_Issues,Technical_Issues:download-error,The PDF fails to open after I click the download icon.
+TKT-0168,Technical_Issues,Technical_Issues:download-error,Reports cannot be exported because the download button fails.
+TKT-0169,Technical_Issues,Technical_Issues:update-error,The new version won't install from the app store.
+TKT-0170,Technical_Issues,Technical_Issues:update-error,The update stops at 80 percent and reports an installation error.
+TKT-0171,Technical_Issues,Technical_Issues:update-error,I am unable to upgrade the application on my device.
+TKT-0172,Technical_Issues,Technical_Issues:connection-error,The website says network error even though Wi-Fi is working.
+TKT-0173,Technical_Issues,Technical_Issues:connection-error,The application claims it is offline with a stable connection.
+TKT-0174,Technical_Issues,Technical_Issues:connection-error,The connection warning keeps appearing on every screen.
+TKT-0175,Technical_Issues,Technical_Issues:cart-glitch,Products keep disappearing from my shopping cart when I refresh.
+TKT-0176,Technical_Issues,Technical_Issues:cart-glitch,The cart quantity changes by itself when I reload the page.
+TKT-0177,Technical_Issues,Technical_Issues:cart-glitch,Adding an item to the basket shows the wrong count due to a glitch.
+TKT-0178,Technical_Issues,Technical_Issues:language-display,Hindi letters appear as boxes after switching the app language.
+TKT-0179,Technical_Issues,Technical_Issues:language-display,Text is garbled when I select Marathi in the settings.
+TKT-0180,Technical_Issues,Technical_Issues:language-display,The interface fonts are broken on the regional language screen.
+TKT-0181,Account_Support,Account_Support:password-reset,I forgot my password and need to reset it.
+TKT-0182,Account_Support,Account_Support:password-reset,Please help me recover access because I cannot remember my login password.
+TKT-0183,Account_Support,Account_Support:password-reset,The password reset link for my profile has expired.
+TKT-0184,Account_Support,Account_Support:profile-phone,Please update the mobile number associated with my account.
+TKT-0185,Account_Support,Account_Support:profile-phone,I changed my SIM and need to register my new phone number.
+TKT-0186,Account_Support,Account_Support:profile-phone,How can I edit the contact number in my profile?
+TKT-0187,Account_Support,Account_Support:email-change,I want to change the registered email on my account.
+TKT-0188,Account_Support,Account_Support:email-change,The email address in my profile is old; how do I update it?
+TKT-0189,Account_Support,Account_Support:email-change,Please explain how to replace the email linked to my account.
+TKT-0190,Account_Support,Account_Support:login-otp,The login OTP doesn't come to my registered phone.
+TKT-0191,Account_Support,Account_Support:login-otp,I cannot sign in because my authentication code never arrives.
+TKT-0192,Account_Support,Account_Support:login-otp,The verification SMS for account access is missing.
+TKT-0193,Account_Support,Account_Support:account-lock,My account is locked after several incorrect password attempts.
+TKT-0194,Account_Support,Account_Support:account-lock,I am unable to sign in because my profile has been temporarily suspended.
+TKT-0195,Account_Support,Account_Support:account-lock,Please help unlock the account so I can access it.
+TKT-0196,Account_Support,Account_Support:delete-account,I want to permanently close my account and remove my profile.
+TKT-0197,Account_Support,Account_Support:delete-account,How do I request deletion of my user account?
+TKT-0198,Account_Support,Account_Support:delete-account,Please disable my membership; I no longer use the service.
+TKT-0199,Account_Support,Account_Support:registration,I cannot register a new account with my mobile number.
+TKT-0200,Account_Support,Account_Support:registration,How do I create a customer profile on the platform?
+TKT-0201,Account_Support,Account_Support:registration,The signup form says my email is already registered.
+TKT-0202,Account_Support,Account_Support:merge-profiles,I accidentally created two accounts and want to combine them.
+TKT-0203,Account_Support,Account_Support:merge-profiles,Can you merge my email profile with the phone-based account?
+TKT-0204,Account_Support,Account_Support:merge-profiles,My two customer accounts need to be consolidated.
+TKT-0205,Account_Support,Account_Support:name-edit,My name is misspelled in the account settings.
+TKT-0206,Account_Support,Account_Support:name-edit,Please tell me how to correct the display name on my profile.
+TKT-0207,Account_Support,Account_Support:name-edit,I want to update my surname in the registered account.
+TKT-0208,Account_Support,Account_Support:security-alert,I got a login alert from a device I don't recognise.
+TKT-0209,Account_Support,Account_Support:security-alert,Someone may have accessed my account; help me secure my profile.
+TKT-0210,Account_Support,Account_Support:security-alert,I noticed an unfamiliar sign-in and want to revoke active sessions.
+TKT-0211,Account_Support,Account_Support:membership,How can I cancel the renewal of my premium membership?
+TKT-0212,Account_Support,Account_Support:membership,Please help manage my existing subscription from my account.
+TKT-0213,Account_Support,Account_Support:membership,I want to switch my customer membership plan.
+TKT-0214,Account_Support,Account_Support:email-preference,I want to stop receiving promotional emails on my account.
+TKT-0215,Account_Support,Account_Support:email-preference,Please remove my profile from the marketing mailing list.
+TKT-0216,Account_Support,Account_Support:email-preference,How do I edit contact preferences and unsubscribe?
+TKT-0217,Account_Support,Account_Support:address-book,How do I delete an old saved address from my profile settings?
+TKT-0218,Account_Support,Account_Support:address-book,I want to add a new default address in the account address book.
+TKT-0219,Account_Support,Account_Support:address-book,Please explain how to manage the saved addresses on my account.
+TKT-0220,Account_Support,Account_Support:business-profile,Can I add my GSTIN to my business account settings?
+TKT-0221,Account_Support,Account_Support:business-profile,I need to update my organisation details in the profile.
+TKT-0222,Account_Support,Account_Support:business-profile,How can I change my personal account to a business profile?
+TKT-0223,Account_Support,Account_Support:two-factor,How do I enable two-step verification for my account?
+TKT-0224,Account_Support,Account_Support:two-factor,I want to protect my profile with an extra authentication step.
+TKT-0225,Account_Support,Account_Support:two-factor,Please help configure a second login factor.

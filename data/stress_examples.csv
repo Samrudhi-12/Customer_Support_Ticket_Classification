@@ -1,0 +1,11 @@
+message,expected_category
+"I made a QR payment for ₹320 and the web store says payment incomplete.",Payments
+"Request a GST receipt with the billed amount for my workplace.",Payments
+"Delivery van reached the wrong society so please guide the driver to the right building.",Delivery
+"The dispatch scan never changed after leaving Kolkata.",Delivery
+"Please arrange money back for a jacket with a torn sleeve.",Refunds_Returns
+"The exchange parcel was picked up and I need the refund reference.",Refunds_Returns
+"The interface freezes when switching the language to Marathi.",Technical_Issues
+"Clicking the wishlist icon causes the client to crash.",Technical_Issues
+"I need to replace my account email and sign out old sessions.",Account_Support
+"Forgot my sign-in credentials and the recovery page is expired.",Account_Support

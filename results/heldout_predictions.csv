@@ -1,0 +1,46 @@
+ticket_id,category,scenario_id,message,prediction,correct,model_score,suggested_queue
+TKT-0019,Payments,Payments:emi,EMI option is missing on my credit card for this purchase.,Payments,True,0.4559336907830491,Manual review
+TKT-0020,Payments,Payments:emi,"Can I split this ₹18,000 payment into monthly instalments?",Payments,True,0.6166768421106613,Billing and payments
+TKT-0021,Payments,Payments:emi,The instalment plan was displayed but cannot be selected at checkout.,Payments,True,0.5711914722991612,Billing and payments
+TKT-0031,Payments,Payments:payment-link,The payment link expired before I could complete the booking.,Payments,True,0.7689089588973895,Billing and payments
+TKT-0032,Payments,Payments:payment-link,Can you resend a working link to pay for my order?,Refunds_Returns,False,0.29535806004301957,Manual review
+TKT-0033,Payments,Payments:payment-link,I opened the checkout URL and it says the payment session has ended.,Payments,True,0.8604562238066392,Billing and payments
+TKT-0040,Payments,Payments:upi-limit,"The app says UPI transaction limit exceeded for ₹12,000.",Payments,True,0.6770950966463208,Billing and payments
+TKT-0041,Payments,Payments:upi-limit,My payment was blocked because of the daily transfer cap.,Payments,True,0.7184631212414759,Billing and payments
+TKT-0042,Payments,Payments:upi-limit,I need another payment method after reaching the bank limit.,Payments,True,0.5427255069343486,Manual review
+TKT-0070,Delivery,Delivery:serviceability,The app says my PIN code cannot be served for shipping.,Technical_Issues,False,0.33578198852301333,Manual review
+TKT-0071,Delivery,Delivery:serviceability,Do you deliver to this area near Ahmednagar?,Delivery,True,0.5873668131028658,Logistics
+TKT-0072,Delivery,Delivery:serviceability,Why is home delivery unavailable in my postal code?,Delivery,True,0.545564357056978,Manual review
+TKT-0073,Delivery,Delivery:courier-contact,How can I contact the delivery rider about my parcel?,Delivery,True,0.8786664045404781,Logistics
+TKT-0074,Delivery,Delivery:courier-contact,Please tell me how to get in touch with the courier for the current shipment.,Delivery,True,0.5845602702133056,Logistics
+TKT-0075,Delivery,Delivery:courier-contact,The driver cannot find our building; I need to provide directions.,Delivery,True,0.2494389653972525,Manual review
+TKT-0088,Delivery,Delivery:shipping-cost,What is the express courier charge for shipping to Jaipur?,Delivery,True,0.41627752744389007,Manual review
+TKT-0089,Delivery,Delivery:shipping-cost,Please explain the delivery fee for my PIN code.,Delivery,True,0.5211152045858408,Manual review
+TKT-0090,Delivery,Delivery:shipping-cost,How much does standard shipping cost for this parcel?,Delivery,True,0.6150294191742657,Logistics
+TKT-0094,Refunds_Returns,Refunds_Returns:damaged-return,The mixer arrived damaged; I want to return it and get a refund.,Refunds_Returns,True,0.8463515323551061,Returns desk
+TKT-0095,Refunds_Returns,Refunds_Returns:damaged-return,The item is broken and I need a replacement or money back.,Refunds_Returns,True,0.7488590792255907,Returns desk
+TKT-0096,Refunds_Returns,Refunds_Returns:damaged-return,Please start a return for a cracked product.,Refunds_Returns,True,0.8894626439991818,Returns desk
+TKT-0118,Refunds_Returns,Refunds_Returns:return-label,I need the return label to send this item back.,Refunds_Returns,True,0.9351161226853459,Returns desk
+TKT-0119,Refunds_Returns,Refunds_Returns:return-label,The reverse shipment label isn't available on my returns page.,Refunds_Returns,True,0.3350721044780632,Manual review
+TKT-0120,Refunds_Returns,Refunds_Returns:return-label,Where do I print the label for a product return?,Refunds_Returns,True,0.7513831055927036,Returns desk
+TKT-0121,Refunds_Returns,Refunds_Returns:rejected-return,My return was rejected although the product was unused.,Refunds_Returns,True,0.7908502771765455,Returns desk
+TKT-0122,Refunds_Returns,Refunds_Returns:rejected-return,Why was the exchange request denied when I followed the policy?,Refunds_Returns,True,0.7479329532978063,Returns desk
+TKT-0123,Refunds_Returns,Refunds_Returns:rejected-return,Please review the rejected return eligibility.,Refunds_Returns,True,0.8229646453043576,Returns desk
+TKT-0145,Technical_Issues,Technical_Issues:button-bug,The add-to-cart button does nothing when I tap it.,Technical_Issues,True,0.46439671190055154,Manual review
+TKT-0146,Technical_Issues,Technical_Issues:button-bug,I press save but the form won't respond.,Technical_Issues,True,0.2856674474487469,Manual review
+TKT-0147,Technical_Issues,Technical_Issues:button-bug,The submit button is disabled despite completing all fields.,Technical_Issues,True,0.2835474397950569,Manual review
+TKT-0160,Technical_Issues,Technical_Issues:device-compatibility,The page layout breaks on my tablet in landscape mode.,Technical_Issues,True,0.5678720047802699,Technical support
+TKT-0161,Technical_Issues,Technical_Issues:device-compatibility,The application isn't displaying correctly on my Android device.,Technical_Issues,True,0.7759364624134395,Technical support
+TKT-0162,Technical_Issues,Technical_Issues:device-compatibility,Buttons overlap on my small phone screen.,Technical_Issues,True,0.4537855672314892,Manual review
+TKT-0166,Technical_Issues,Technical_Issues:download-error,The app throws an error when downloading my order receipt.,Technical_Issues,True,0.7499663258754685,Technical support
+TKT-0167,Technical_Issues,Technical_Issues:download-error,The PDF fails to open after I click the download icon.,Technical_Issues,True,0.5645569545593049,Technical support
+TKT-0168,Technical_Issues,Technical_Issues:download-error,Reports cannot be exported because the download button fails.,Technical_Issues,True,0.299415484835666,Manual review
+TKT-0181,Account_Support,Account_Support:password-reset,I forgot my password and need to reset it.,Account_Support,True,0.47001307620761396,Manual review
+TKT-0182,Account_Support,Account_Support:password-reset,Please help me recover access because I cannot remember my login password.,Account_Support,True,0.8773250408544149,Account support
+TKT-0183,Account_Support,Account_Support:password-reset,The password reset link for my profile has expired.,Account_Support,True,0.6224232620681937,Account support
+TKT-0205,Account_Support,Account_Support:name-edit,My name is misspelled in the account settings.,Account_Support,True,0.6384824839553536,Account support
+TKT-0206,Account_Support,Account_Support:name-edit,Please tell me how to correct the display name on my profile.,Account_Support,True,0.7622001275916777,Account support
+TKT-0207,Account_Support,Account_Support:name-edit,I want to update my surname in the registered account.,Account_Support,True,0.9378485820001474,Account support
+TKT-0217,Account_Support,Account_Support:address-book,How do I delete an old saved address from my profile settings?,Account_Support,True,0.8453779075229806,Account support
+TKT-0218,Account_Support,Account_Support:address-book,I want to add a new default address in the account address book.,Account_Support,True,0.631843901349558,Account support
+TKT-0219,Account_Support,Account_Support:address-book,Please explain how to manage the saved addresses on my account.,Account_Support,True,0.8127731415519228,Account support
